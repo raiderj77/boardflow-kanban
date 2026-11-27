@@ -1,0 +1,261 @@
+.boardflow-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.boardflow-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.boardflow-title {
+  font-weight: 600;
+  font-size: var(--font-ui-medium);
+}
+
+.boardflow-count {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.boardflow-spacer {
+  flex: 1;
+}
+
+.boardflow-header-btn {
+  cursor: pointer;
+}
+
+.boardflow-empty {
+  padding: 24px;
+  color: var(--text-muted);
+}
+
+.boardflow-board {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 12px;
+  flex: 1;
+}
+
+.boardflow-list {
+  flex: 0 0 276px;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.boardflow-list-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 4px 6px;
+}
+
+.boardflow-list-name {
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.boardflow-list-count {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.boardflow-list-count.is-over {
+  color: var(--text-error);
+  font-weight: 600;
+}
+
+.boardflow-complete-chip {
+  align-self: flex-start;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-success, var(--text-muted));
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 999px;
+  padding: 0 8px;
+  margin: 0 4px 6px;
+}
+
+.boardflow-cards {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 2px;
+  min-height: 24px;
+}
+
+.boardflow-card {
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: grab;
+}
+
+.boardflow-card.drop-before {
+  box-shadow: 0 -2px 0 0 var(--interactive-accent);
+}
+
+.boardflow-card.drop-after {
+  box-shadow: 0 2px 0 0 var(--interactive-accent);
+}
+
+.boardflow-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.boardflow-check {
+  margin-top: 3px;
+  flex: 0 0 auto;
+}
+
+.boardflow-card-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.boardflow-card-text p {
+  margin: 0;
+}
+
+.boardflow-card-actions {
+  display: none;
+  gap: 2px;
+  flex: 0 0 auto;
+}
+
+.boardflow-card:hover .boardflow-card-actions {
+  display: flex;
+}
+
+.boardflow-icon-btn {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 2px;
+  cursor: pointer;
+  color: var(--text-muted);
+  height: auto;
+}
+
+.boardflow-icon-btn:hover {
+  color: var(--text-normal);
+}
+
+.boardflow-card-body {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.boardflow-card-body p {
+  margin: 0 0 4px;
+}
+
+.boardflow-card-meta {
+  margin-top: 4px;
+  display: flex;
+  gap: 4px;
+}
+
+.boardflow-chip {
+  font-size: var(--font-ui-smaller);
+  background: var(--background-modifier-hover);
+  border-radius: 999px;
+  padding: 0 7px;
+  line-height: 1.7;
+}
+
+.boardflow-raw {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  white-space: pre-wrap;
+  padding: 2px 4px;
+}
+
+.boardflow-add {
+  padding-top: 6px;
+}
+
+.boardflow-add-btn,
+.boardflow-add-list-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.boardflow-add-btn:hover,
+.boardflow-add-list-btn:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+.boardflow-add-input {
+  width: 100%;
+  resize: vertical;
+}
+
+.boardflow-add-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.boardflow-add-list {
+  flex: 0 0 276px;
+}
+
+.boardflow-bases {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 12px;
+}
+
+.boardflow-bases-column {
+  flex: 0 0 240px;
+}
+
+.boardflow-bases-card {
+  padding: 4px 8px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.boardflow-edit-body {
+  max-height: 160px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+.boardflow-edit-body-label {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
