@@ -93,7 +93,7 @@ export class CardEditModal extends Modal {
         .setValue(this.text)
         .onChange((v) => (this.text = v.replace(/\n/g, " ")));
       area.inputEl.rows = 3;
-      area.inputEl.style.width = "100%";
+      area.inputEl.addClass("boardflow-edit-textarea");
     });
 
     if (this.card.body.length) {

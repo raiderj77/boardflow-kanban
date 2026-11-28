@@ -1,7 +1,7 @@
 {
   "id": "boardflow-kanban",
   "name": "Boardflow Kanban",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.15.1",
   "description": "A maintained Kanban board for your notes. Opens existing Kanban plugin board files as-is, with no migration: your boards stay plain Markdown.",
   "author": "Boardflow contributors",
